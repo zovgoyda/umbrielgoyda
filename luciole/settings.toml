@@ -1,0 +1,7 @@
+schema_version = 1
+
+[browser]
+show_preview = false
+show_sidebar = true
+terminal_command = "kitty"
+view_mode = "grid"

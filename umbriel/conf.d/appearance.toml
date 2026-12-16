@@ -1,0 +1,17 @@
+# -------------------------- ВНЕШНИЙ ВИД --------------------------
+[appearance]
+prefer_no_csd = true
+border_width = 2
+corner_radius = 20
+opaque_fullscreen = false
+
+[appearance.blur]
+enabled = true
+passes = 2
+radius = 4
+
+[appearance.shadow]
+enabled = true
+softness = 8
+offset_x = 0
+offset_y = 0

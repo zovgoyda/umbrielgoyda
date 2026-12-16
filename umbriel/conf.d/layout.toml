@@ -1,0 +1,9 @@
+# ---------------------------- РАСКЛАДКА ----------------------------
+[layout]
+mode = "scrolling"
+gap = 10
+
+[layout.scrolling]
+default_extent_fraction = 0.5
+center_focused = "never"
+scroll_step = 60

@@ -1,0 +1,15 @@
+# ------------------------------ ВВОД ------------------------------
+[input.keyboard]
+layout = "us,ru"
+options = "grp:alt_shift_toggle"
+
+[input.mouse]
+accel_profile = "flat"
+sensitivity = 0.0
+
+[input.cursor]
+theme = "macOS-White"
+size = 24
+
+[input.focus]
+follows_mouse = "sloppy"

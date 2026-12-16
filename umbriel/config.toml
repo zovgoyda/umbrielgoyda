@@ -1,0 +1,13 @@
+[include.optional]
+files = [
+  "noctalia.toml",
+  "conf.d/general.toml",
+  "conf.d/outputs.toml",
+  "conf.d/layout.toml",
+  "conf.d/appearance.toml",
+  "conf.d/animations.toml",
+  "conf.d/input.toml",
+  "conf.d/binds.toml",
+  "conf.d/window-rules.toml",
+  "conf.d/layer-rules.toml",
+]

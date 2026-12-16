@@ -1,0 +1,4 @@
+# ----------------------- ОБЩЕЕ И АВТОЗАПУСК -----------------------
+[general]
+autostart = ["noctalia"]
+show_cheatsheet = false

@@ -1,0 +1,9 @@
+type = process
+command = /usr/bin/env bash "/home/goyda/zapret-discord-youtube-linux/service.sh" daemon
+stop-command = /usr/bin/env bash "/home/goyda/zapret-discord-youtube-linux/service.sh" kill
+stop-timeout = 3
+waits-for = network.target
+
+restart = on-failure
+restart-delay = 1
+restart-limit-count = 5

@@ -1,0 +1,12 @@
+# ---------------------------- АНИМАЦИИ ----------------------------
+[animation]
+enabled = true
+duration_ms = 250
+
+[animation.windows_in]
+style = "popin"
+scale = 0.87
+
+[animation.windows_out]
+style = "popin"
+scale = 0.87

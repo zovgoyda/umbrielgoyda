@@ -1,0 +1,59 @@
+# ------------------------- ОСНОВНЫЕ БИНДЫ -------------------------
+[keybinds]
+"Alt+R" = { action = "spawn kitty", repeat = false }
+"Mod+Q" = { action = "window-close", repeat = false, allow_when_inhibited = true }
+"Mod+F" = "window-toggle-maximize"
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", allow_when_inhibited = true }
+"Mod+M" = "session-quit"
+"Mod+E" = { action = "spawn luciole", repeat = false }
+"Mod+W" = { action = "spawn firefox", repeat = false }
+"Mod+V" = { action = "window-toggle-floating", allow_when_inhibited = true }
+"Mod+grave" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+Comma" = { action = "spawn noctalia msg settings-toggle", repeat = false }
+"Mod+X" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+"Mod+L" = { action = "spawn noctalia msg session lock", repeat = false }
+"Home" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+
+# ----------------------- ОКНА И РАСКЛАДКА -----------------------
+"Mod+J" = "layout-toggle-split"
+"Mod+R" = "window-set-primary-extent 0.5"
+"Mod+Shift+R" = "window-cycle-primary-extent"
+"Mod+Shift+J" = "workspace-set-layout toggle dwindle scrolling"
+
+# ------------------------ НАВИГАЦИЯ ПО ОКНАМ ------------------------
+"Mod+Left" = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+Up" = "window-focus-up"
+"Mod+Down" = "window-focus-down"
+"Mod+Shift+WheelDown" = { action = "window-focus-right", cooldown_ms = 150 }
+"Mod+Shift+WheelUp" = { action = "window-focus-left", cooldown_ms = 150 }
+
+# ------------------------ РАБОЧИЕ ПРОСТРАНСТВА ------------------------
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+Shift+1" = { action = "window-move-to-workspace --index 1", repeat = false, allow_when_inhibited = true }
+"Mod+Shift+2" = { action = "window-move-to-workspace --index 2", repeat = false, allow_when_inhibited = true }
+"Mod+Shift+3" = { action = "window-move-to-workspace --index 3", repeat = false, allow_when_inhibited = true }
+"Mod+Shift+4" = { action = "window-move-to-workspace --index 4", repeat = false, allow_when_inhibited = true }
+"Mod+Shift+5" = { action = "window-move-to-workspace --index 5", repeat = false, allow_when_inhibited = true }
+"Mod+WheelDown" = { action = "workspace-next", cooldown_ms = 150 }
+"Mod+WheelUp" = { action = "workspace-previous", cooldown_ms = 150 }
+
+# --------------------------- СКРЕТЧПАД ---------------------------
+"Mod+S" = "scratchpad-toggle"
+"Mod+Shift+S" = "window-move-to-scratchpad"
+
+# -------------------------- МУЛЬТИМЕДИА --------------------------
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioMicMute" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle", allow_when_locked = true, repeat = false }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true }
+"XF86AudioPause" = { action = "spawn noctalia msg media toggle", allow_when_locked = true }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }

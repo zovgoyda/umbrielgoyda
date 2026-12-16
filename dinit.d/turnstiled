@@ -1,0 +1,7 @@
+type = process
+command = /usr/bin/turnstiled
+logfile = /var/log/dinit/turnstiled.log
+before: login.target
+depends-on: local.target
+
+depends-on = elogind
