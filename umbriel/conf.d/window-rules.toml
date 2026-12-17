@@ -47,3 +47,8 @@ windowed_fullscreen = true
 [[window_rule]]
 match.app_id = "^PortProton$"
 default_floating = true
+
+[[window_rule]]
+match.app_id = "^hoi4$"
+match.is_fullscreen = true
+confine_pointer = true
