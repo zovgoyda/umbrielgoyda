@@ -55,7 +55,8 @@ order = [ "default" ]
         "w-engine-widget",
         "current",
         "bar_3",
-        "bar_4"
+        "bar_4",
+        "button"
     ]
     font_family = "JetBrains Mono"
     font_scale = 1.0
@@ -784,9 +785,12 @@ video_directory = "/home/goyda/"
 [plugin_settings."tadomika_ari/w-engine"]
 sync_colors = false
 
+[plugin_settings."v1rus-dev/walleverything"]
+github_repos = []
+
 [plugins]
 auto_update = "all"
-enabled = [ "icefish/phone-connect", "avivbintangaringga/nextboot-selector", "tadomika_ari/w-engine", "thaer99ob/default-apps" ]
+enabled = [ "icefish/phone-connect", "avivbintangaringga/nextboot-selector", "thaer99ob/default-apps", "tadomika_ari/w-engine" ]
 
     [[plugins.source]]
     enabled = true
@@ -835,8 +839,7 @@ show_close_buttons = true
 show_location = true
 telemetry_enabled = false
 time_format = "{:%H:%M}"
-umbriel_audio_provider_enabled = false
-umbriel_overview_type_to_launch_enabled = false
+umbriel_audio_provider_enabled = true
 
     [shell.animation]
     enabled = true
@@ -1048,12 +1051,12 @@ custom_palette = ""
 mode = "dark"
 shell_mode = "follow"
 source = "wallpaper"
-sync_color_scheme = true
-wallpaper_scheme = "m3-tonal-spot"
+wallpaper_scheme = "faithful"
 
     [theme.templates]
     builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "mango", "niri", "qt", "umbriel" ]
     community_ids = [
+        "claude-code",
         "pywalfox",
         "discord",
         "libreoffice",
@@ -1063,6 +1066,7 @@ wallpaper_scheme = "m3-tonal-spot"
         "steam",
         "fuzzel",
         "fastfetch",
+        "qbittorrent",
         "hyprtoolkit",
         "papirus-icons",
         "thunar",
@@ -1098,7 +1102,7 @@ transition_on_startup = false
     path = "/home/goyda/SSD/wallpapers/ср.webp"
 
     [wallpaper.monitors.HDMI-A-2]
-    path = "/home/goyda/SSD/wallpapers/1632688330_upf5m4l0aoo51.jpg"
+    path = "/home/goyda/SSD/wallpapers/wallhaven-rdr5gj.jpg"
 
 [weather]
 effects = true
@@ -1124,6 +1128,9 @@ type = "raycursive/discord-voice:bar"
 
 [widget.bar_4]
 type = "demencia89/androidconnect:bar"
+
+[widget.button]
+type = "v1rus-dev/walleverything:button"
 
 [widget.clock]
 anchor = true
