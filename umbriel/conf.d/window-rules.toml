@@ -42,7 +42,7 @@ height = 920
 
 [[window_rule]]
 match.app_id = "^steam_proton$"
-windowed_fullscreen = true
+#windowed_fullscreen = true
 
 [[window_rule]]
 match.app_id = "^PortProton$"

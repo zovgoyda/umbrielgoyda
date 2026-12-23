@@ -27,6 +27,7 @@
 "Mod+Down" = "window-focus-down"
 "Mod+Shift+WheelDown" = { action = "window-focus-right", cooldown_ms = 150 }
 "Mod+Shift+WheelUp" = { action = "window-focus-left", cooldown_ms = 150 }
+"Mod+Tab" = "overview-toggle"
 
 # ------------------------ РАБОЧИЕ ПРОСТРАНСТВА ------------------------
 "Mod+1" = "workspace-switch --index 1"
