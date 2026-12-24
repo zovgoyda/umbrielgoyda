@@ -3,7 +3,7 @@ schema_version = 1
 [browser]
 archive_compression_level = "maximum"
 archive_format = "seven_zip"
-corner_radius_scale = 0.0
+corner_radius_scale = 6.0
 directories_first = true
 group_by = "none"
 hidden_last = false
