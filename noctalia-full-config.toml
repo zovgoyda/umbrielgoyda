@@ -33,14 +33,15 @@ order = [ "default" ]
     border_width = 0.0
     capsule = true
     capsule_border_width = 1.0
-    capsule_fill = "surface_container"
+    capsule_fill = "secondary_container"
     capsule_group = []
-    capsule_opacity = 1.0
+    capsule_opacity = 0.23999999463558197
     capsule_padding = 6.0
-    capsule_thickness = 0.7599999904632568
+    capsule_radius = 0.0
+    capsule_thickness = 0.6700000166893005
     center = [ "clock" ]
     compositor_blur = true
-    concave_edge_corners = true
+    concave_edge_corners = false
     contact_shadow = true
     enabled = true
     end = [
@@ -68,24 +69,24 @@ order = [ "default" ]
     hover_highlight = true
     layer = "top"
     margin_edge = 0
-    margin_ends = 400
+    margin_ends = 0
     margin_opposite_edge = 0
-    padding = 14
+    padding = 10
     panel_overlap = 0
     position = "top"
-    radius = 12
-    radius_bottom_left = 12
-    radius_bottom_right = 12
-    radius_top_left = 12
-    radius_top_right = 12
+    radius = 0
+    radius_bottom_left = 0
+    radius_bottom_right = 0
+    radius_top_left = 0
+    radius_top_right = 0
     reserve_space = true
-    scale = 1.0
+    scale = 1.100000023841858
     shadow = true
     show_on_workspace_switch = true
     show_tooltip = true
     smart_auto_hide = false
-    start = [ "launcher", "wallpaper", "workspaces", "nextboot-selector", "cpu", "bar_2" ]
-    thickness = 34
+    start = [ "launcher", "wallpaper", "workspaces", "nextboot-selector", "widget", "bar_2" ]
+    thickness = 30
     widget_spacing = 6
 
         [bar.default.dead_zone]
@@ -96,7 +97,7 @@ warning_threshold = 10
 
 [bluetooth]
 connect_when_enabled = false
-connection_notifications = false
+connection_notifications = true
 
 [brightness]
 enable_ddcutil = false
@@ -105,7 +106,7 @@ ignore_mmids = []
 minimum_brightness = 0.0
 scheduled_day_brightness = 1.0
 scheduled_night_brightness = 0.5
-sync_all_monitors = false
+sync_all_monitors = true
 
 [calendar]
 dedupe_events = false
@@ -209,7 +210,7 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000003]
     box_height = 48.0
     box_width = 112.0
-    cx = 3158.0
+    cx = 3200.0
     cy = 206.0
     enabled = true
     output = "DP-1"
@@ -227,7 +228,7 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000004]
     box_height = 48.0
     box_width = 112.0
-    cx = 3272.0
+    cx = 3328.0
     cy = 206.0
     enabled = true
     output = "DP-1"
@@ -245,8 +246,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000005]
     box_height = 48.0
     box_width = 112.0
-    cx = 3158.0
-    cy = 272.0
+    cx = 3200.0
+    cy = 290.0
     enabled = true
     output = "DP-1"
     placement_height = 1440.0
@@ -263,8 +264,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000006]
     box_height = 48.0
     box_width = 112.0
-    cx = 3272.0
-    cy = 272.0
+    cx = 3328.0
+    cy = 290.0
     enabled = true
     output = "DP-1"
     placement_height = 1440.0
@@ -281,8 +282,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000007]
     box_height = 48.0
     box_width = 112.0
-    cx = 3158.0
-    cy = 338.0
+    cx = 3216.0
+    cy = 352.0
     enabled = true
     output = "DP-1"
     placement_height = 1440.0
@@ -299,8 +300,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000008]
     box_height = 340.0
     box_width = 320.0
-    cx = 3176.0
-    cy = 266.0
+    cx = 3256.0
+    cy = 282.0
     enabled = true
     output = "DP-1"
     placement_height = 1440.0
@@ -310,14 +311,15 @@ widget_order = [
 
         [desktop_widgets.widget.desktop-widget-0000000000000008.settings]
         background_opacity = 0.76
+        background_radius = 0
         opacity = 1.0
         title = ""
 
     [desktop_widgets.widget.desktop-widget-0000000000000009]
     box_height = 40.0
     box_width = 272.0
-    cx = 3176.0
-    cy = 146.0
+    cx = 3248.0
+    cy = 144.0
     enabled = true
     output = "DP-1"
     placement_height = 1440.0
@@ -335,8 +337,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-000000000000000a]
     box_height = 32.0
     box_width = 48.0
-    cx = 3056.0
-    cy = 206.0
+    cx = 3120.0
+    cy = 208.0
     enabled = true
     output = "DP-1"
     placement_height = 1440.0
@@ -354,8 +356,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-000000000000000b]
     box_height = 32.0
     box_width = 48.0
-    cx = 3056.0
-    cy = 272.0
+    cx = 3120.0
+    cy = 282.0
     enabled = true
     output = "DP-1"
     placement_height = 1440.0
@@ -373,8 +375,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-000000000000000c]
     box_height = 32.0
     box_width = 48.0
-    cx = 3056.0
-    cy = 338.0
+    cx = 3120.0
+    cy = 352.0
     enabled = true
     output = "DP-1"
     placement_height = 1440.0
@@ -466,7 +468,7 @@ enabled = false
     command = ""
 
     [hot_corners.top_left]
-    action = "launcher"
+    action = "control_center"
     command = ""
 
     [hot_corners.top_right]
@@ -850,7 +852,13 @@ github_repos = []
 
 [plugins]
 auto_update = "all"
-enabled = [ "icefish/phone-connect", "avivbintangaringga/nextboot-selector", "thaer99ob/default-apps", "tadomika_ari/w-engine" ]
+enabled = [
+    "icefish/phone-connect",
+    "avivbintangaringga/nextboot-selector",
+    "thaer99ob/default-apps",
+    "weinguyen/procmon",
+    "tadomika_ari/w-engine"
+]
 
     [[plugins.source]]
     enabled = true
@@ -876,11 +884,11 @@ clipboard_enabled = true
 clipboard_history_max_entries = 600
 clipboard_image_action_command = ""
 clipboard_keep_from_closed_apps = true
-corner_radius_scale = 1.0
+corner_radius_scale = 0.0
 date_format = "%A, %x"
 disable_mipmaps = false
 external_ip_enabled = false
-font_family = "Inter Variable"
+font_family = "JetBrains Mono"
 input_borders = true
 launch_apps_as_systemd_services = false
 launch_apps_custom_command = ""
@@ -902,7 +910,7 @@ setup_wizard_enabled = true
 shared_gl_context = true
 show_close_buttons = true
 show_location = true
-telemetry_enabled = false
+telemetry_enabled = true
 time_format = "{:%H:%M}"
 umbriel_audio_provider_enabled = true
 umbriel_overview_close_on_launch_enabled = false
@@ -921,13 +929,13 @@ umbriel_overview_type_to_launch_enabled = false
     app_grid = false
     auto_paste = "auto"
     categories = true
-    category_icons_only = false
+    category_icons_only = true
     colorize_icons = true
     compact = false
     default_view = "recent"
     fetch_exchange_rates = true
     ignore_mouse = false
-    layout = "full"
+    layout = "simple"
     pinned = [ "Steam", "steam", "vesktop", "Lesta Game Center", "Happ" ]
     provider_prefix = "/"
     search_position = "bottom"
@@ -983,7 +991,7 @@ umbriel_overview_type_to_launch_enabled = false
     screen_filter_regex = ""
 
     [shell.screen_corners]
-    enabled = true
+    enabled = false
     size = 32
 
     [shell.screenshot]
@@ -1071,6 +1079,17 @@ umbriel_overview_type_to_launch_enabled = false
         shortcut = "4"
         variant = "default"
 
+        [[shell.session.actions]]
+        action = "command"
+        command = "notify-send 'Noctalia' 'Custom session entry'"
+        countdown_seconds = 0.0
+        enabled = false
+        glyph = ""
+        label = ""
+        lockscreen_shortcut = ""
+        shortcut = ""
+        variant = "default"
+
     [shell.shadow]
     alpha = 0.550000011920929
     direction = "down"
@@ -1132,14 +1151,14 @@ community_palette = "Oxocarbon"
 custom_palette = ""
 mode = "dark"
 pure_black_dark = false
-shell_mode = "follow"
+shell_mode = "dark"
 source = "wallpaper"
 sync_color_scheme = true
 terminal_colors = "palette"
-wallpaper_scheme = "faithful"
+wallpaper_scheme = "m3-monochrome"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "mango", "niri", "qt", "umbriel" ]
+    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "luciole", "mango", "qt", "umbriel" ]
     community_ids = [
         "claude-code",
         "pywalfox",
@@ -1215,10 +1234,13 @@ type = "v1rus-dev/walleverything:button"
 anchor = true
 type = "clock"
 
+[widget.control-center]
+enabled = false
+type = "control-center"
+
 [widget.cpu]
 stat = "cpu_usage"
 type = "sysmon"
-visualization = "none"
 
 [widget.current]
 type = "thaer99ob/default-apps:current"
@@ -1273,6 +1295,10 @@ type = "volume"
 stat = "ram_used"
 type = "sysmon"
 
+[widget.session]
+enabled = false
+type = "session"
+
 [widget.spacer]
 interactive = false
 type = "spacer"
@@ -1291,6 +1317,9 @@ type = "tray"
 
 [widget.w-engine-widget]
 type = "tadomika_ari/w-engine:w-engine-widget"
+
+[widget.widget]
+type = "weinguyen/procmon:widget"
 
 [widget.workspaces]
 colorize_icons = true
