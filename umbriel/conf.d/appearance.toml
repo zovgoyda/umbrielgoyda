@@ -2,7 +2,7 @@
 [appearance]
 prefer_no_csd = true
 border_width = 2
-corner_radius = 20
+corner_radius = 0
 opaque_fullscreen = false
 
 [appearance.blur]
